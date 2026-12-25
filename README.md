@@ -4,7 +4,7 @@ A fast, distraction-free G-code / NC-code viewer for NC programmers, built with 
 
 ## Download
 
-Get the latest version from the **[Releases page](https://github.com/NC-PB/NCView/releases/latest)**:
+Get the latest version from the **[Releases page](https://github.com/CNC-Master-xyz/NCView/releases/latest)**:
 
 | System | File |
 | --- | --- |
@@ -42,7 +42,7 @@ The installers are not signed with a paid certificate, so the system warns on fi
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/NC-PB/NCView.git
+   git clone https://github.com/CNC-Master-xyz/NCView.git
    cd NCView
    ```
 
